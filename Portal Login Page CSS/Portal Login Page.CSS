@@ -1,0 +1,17 @@
+<style>
+        .TPLOGO{box-shadow: 2px 2px 20px 10px rgb(175, 173, 173); border-radius: 50%;}
+        .div {background-color: rgba(144, 143, 151, 0.37); width:200px; margin: 0 auto; padding: 10px; 
+            border-radius: 10px;box-shadow: 2px 2px 20px 5px rgba(241, 229, 229, 0.473); width: 350px;}
+        /* #TS {color:rgb(255, 0, 0); text-align: center; padding:10px; border-radius:10px; padding: 5px;} */
+        .lp {color: rgb(255, 255, 255); text-align: center;}
+        .log {text-align:left; width: 300px; height: 20px; border-radius: 5px; padding: 5px;}
+        .pas {width: 300px; height: 20px; border-radius: 5px; padding: 5px;}
+        .but {width: 100px; height: 30px; border-radius: 10px; background-color: rgb(0, 255, 136); font-weight: bold; cursor: pointer;}
+        form {margin: 0,auto; text-align: center; }
+        .but:hover {background-color: rgba(0, 191, 255, 0.267); color: rgb(173, 92, 92);}
+        .TPLOGO{box-shadow: 2px 2px 20px 10px rgb(175, 173, 173); border-radius: 50%;}
+        img {border-radius: 50%; display: block; margin-left: auto; margin-right: auto;}
+        header {text-align: center; font-size: 50px; color: rgb(255, 255, 255); font-weight: bold; padding: 10px;} 
+        .checkbox {width: 10px; height: 10px; margin-right: 150px; margin-right: 10px;}
+        
+      </style>
